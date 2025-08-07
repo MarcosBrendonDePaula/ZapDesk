@@ -1,0 +1,35 @@
+{
+  "$schema": "https://json.schemastore.org/claude-code-settings.json",
+  "permissions": {
+    "allow": [
+      "Bash(bun init:*)",
+      "Bash(mkdir:*)",
+      "Bash(bun create:*)",
+      "Bash(bun install:*)",
+      "Bash(bun run:*)",
+      "Bash(bun add:*)",
+      "Bash(NODE_ENV=production bun run start)",
+      "Bash(NODE_ENV=production bun run dist/index.js)",
+      "Bash(cp:*)",
+      "Bash(mv:*)",
+      "Bash(git add:*)",
+      "Bash(git commit:*)",
+      "Bash(git config:*)",
+      "Bash(diff:*)",
+      "Bash(find:*)",
+      "Bash(ls:*)",
+      "Bash(rm:*)",
+      "Bash(grep:*)",
+      "Bash(timeout:*)",
+      "Bash(docker:*)",
+      "Bash(curl:*)",
+      "Bash(npm run dev:*)",
+      "Bash(bun core/cli/index.ts dev)",
+      "Bash(npm run build:*)",
+      "Bash(npx tsc:*)",
+      "Bash(bun:*)",
+      "Bash(vite build:*)"
+    ],
+    "deny": []
+  }
+}
